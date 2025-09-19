@@ -1,0 +1,25 @@
+{
+  "name": "graphql-social-media-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MohammedKhalidMahmoud/GraphQL-social-media-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MohammedKhalidMahmoud/GraphQL-social-media-app/issues"
+  },
+  "homepage": "https://github.com/MohammedKhalidMahmoud/GraphQL-social-media-app#readme",
+  "type": "module",
+  "dependencies": {
+    "@apollo/server": "^5.0.0",
+    "graphql": "^16.11.0"
+  }
+}
